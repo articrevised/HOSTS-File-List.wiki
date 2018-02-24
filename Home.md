@@ -1,1 +1,1 @@
-Welcome to the HOSTS-File-List wiki!
+[how to make/edit hosts file](https://github.com/articrevised/HOSTS-File-List/wiki/edit-make-hosts-file)
