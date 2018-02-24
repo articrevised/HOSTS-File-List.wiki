@@ -1,0 +1,1 @@
+[Tutorial on how to make a hosts file or edit one](https://www.howtogeek.com/howto/27350/beginner-geek-how-to-edit-your-hosts-file/)
